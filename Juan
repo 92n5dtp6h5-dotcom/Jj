@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/hjoseph7/IPTV-Logos/master/Logos/RTVE_24h.png", RTVE 24h (España)
+https://rtve-live.cdn.telefonica.com/24H_CANARIAS/24H_CANARIAS.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/DW_Logo_2012.svg", DW Español (Alemania)
+https://dwamdstream102.akamaized.net/hls/live/2015530/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/France_24_logo.svg", France 24 Español (Francia)
+https://static.france24.com/live/f24_es.video/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/43/RT_Logo.svg", RT en Español
+https://rt-esp.akamaized.net/hls/esp/playlist_2500.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Telesur.png", TeleSUR (Latinoamérica)
+https://telesur.cloudvideo.com.ec/telesur/smil:telesur.smil/playlist.m3u8
